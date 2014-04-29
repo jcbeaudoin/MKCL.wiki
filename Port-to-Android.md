@@ -14,7 +14,7 @@ The FFI is the biggest problem. It involves writing code in assembler with a car
 
 ## gcc 4+
 
-MKCL is also expecting a fairly standard and recent GNU based development environment with GCC 4 or later, but that is probably well satisfied or exceed by any Android development environment.
+MKCL is also expecting a fairly standard and recent GNU based development environment with GCC 4 or later, but that is probably well satisfied or exceeded by any Android development environment.
 
 # Status
 
