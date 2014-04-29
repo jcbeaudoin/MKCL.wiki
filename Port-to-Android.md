@@ -12,7 +12,7 @@ The GC included in MKCL is a derivative of the Boehm conservative garbage collec
 
 The FFI is the biggest problem. It involves writing code in assembler with a careful study of the Linux ARM ABI used by Android.
 
-The FFI is needed in anything more than a stub form only if one intends to specifically use its very services. It used to be an optional part in ancient times under the name of "dynamic FFI" and MKCL can be still be a pretty useful piece without it. It just cannot then call foreign code from the bytecode interpreter, which is not much of a real drag in most situations.
+The FFI is needed in anything more than a stub form only if one intends to specifically use its very services. It used to be an optional part in ancient times under the name of "dynamic FFI" and MKCL can still be a pretty useful piece without it. It just cannot then call foreign code from the bytecode interpreter, which is not much of a real drag in most situations.
 
 ## gcc 4+
 
