@@ -6,7 +6,7 @@ MKCL has one external dependency outside the set of usually standard Posix libra
 
 ## GC
 
-The GC included in MKCL is a derivative of the Boehm conservative garbage collector ([bdwgc 7.2](http://www.hboehm.info/gc/)). The [Ageneau](https://github.com/ageneau/ecl-mirror) port of ECL to Android will most probably be of best help to get started here. Judging from its commit history our best move here would probably be to simply just to bdwgc 7.4.
+The GC included in MKCL is a derivative of the Boehm conservative garbage collector ([bdwgc 7.2](http://www.hboehm.info/gc/)). The [Ageneau](https://github.com/ageneau/ecl-mirror) port of ECL to Android will most probably be of best help to get started here. Judging from its commit history our best move here would probably be to simply jump to bdwgc 7.4.
 
 ## FFI (optional)
 
