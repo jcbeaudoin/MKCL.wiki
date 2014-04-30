@@ -3,6 +3,7 @@
 ## GMP 4.3.2 or later
 
 MKCL has one external dependency outside the set of usually standard Posix libraries. It is [GMP](https://gmplib.org/). Therefore the availability of GMP (4.3.2 or later) is a prerequisite to the port. The Ageneau port of ECL to Android used MPIR as a substitute to GMP, not sure for what motivation.
+This [port of GMP to Android](https://github.com/Rupan/gmp) seems interesting.
 
 ## GC
 
