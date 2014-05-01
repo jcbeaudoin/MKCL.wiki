@@ -9,11 +9,13 @@ This [port of GMP to Android](https://github.com/Rupan/gmp) seems interesting.
 
 The GC included in MKCL is a derivative of the Boehm conservative garbage collector ([bdwgc 7.2](http://www.hboehm.info/gc/)). The [Ageneau](https://github.com/ageneau/ecl-mirror) port of ECL to Android will most probably be of best help to get started here. Judging from its commit history our best move here would probably be to simply jump to bdwgc 7.4.
 
-## FFI (optional)
+## FFI support of bytecode interpreter (optional)
 
 The FFI is the biggest problem. It involves writing code in assembler with a careful study of the Linux ARM ABI used by Android.
 
-The FFI is needed in anything more than a stub form only if one intends to specifically use its very services. It used to be an optional part in ancient times under the name of "dynamic FFI" and MKCL can still be a pretty useful piece without it. It just cannot then call foreign code from the bytecode interpreter, which is not much of a real drag in most situations.
+The assembler related part of the FFI is needed in anything more than a stub form only if one intends to specifically use its very services. It used to be an optional part in ancient times under the name of "dynamic FFI" and MKCL can still be a pretty useful piece without it. It just cannot then call foreign code from the bytecode interpreter, which is not much of a real drag in most situations.
+
+The parts of the FFI that rely on the native (C based) compiler should be entirely usable without much (or any?) ARM customization.
 
 ## gcc 4+
 
