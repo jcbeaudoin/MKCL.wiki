@@ -21,7 +21,7 @@ The parts of the FFI that rely on the native (C based) compiler should be entire
 
 MKCL is also expecting a fairly standard and recent GNU based development environment with GCC 4 or later, but that is probably well satisfied or exceeded by any Android development environment. After a quick check it seems that GCC as included in the Android NDK has never been below 4.3.X and the currently (NDK 9d) included GCC is 4.6.X.
 
-## Go Native or cross for ever, that is the question
+## Go Native or cross-compile for ever, that is the question
 
 The usual development environment for Android seems to be resolutely a cross-compilation business.  That may be perfectly fine in the C world but it is far from natural in Common Lisp with its eval/compile time expansion of macros each of which may access anything part of the compilation Lisp world, including all the XXX-XXX-limit, least-XXX-XXX and most-XXX-XXX constants just as a starter, and who knows what else.  Any CL software system that expects to be able to compile a file and load it right away to setup the compilation context of its next file cannot be processed seamlessly in such a cross-compilation context.
 
