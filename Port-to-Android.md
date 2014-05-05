@@ -31,4 +31,5 @@ Of course it does not mean that this will be required of every program produced 
 
 # Status
 
-Planning phase.
+Gathering prerequisites. MKCL 1.1.9 now includes bdwgc 7.4 as GC.
+
