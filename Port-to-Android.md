@@ -29,6 +29,9 @@ And for MKCL proper, a cross-compilation situation means a MKCL instance limited
 
 Of course it does not mean that this will be required of every program produced by MKCL on Android, no more than it is the case on any of the current MKCL platforms.
 
+As a mean of getting native compilation without a full GCC port we could consider [tcc](http://bellard.org/tcc/) but then we would most probably face an issue with C library header files (maybe we could hack a set from public documentation and thus avoid license/copyright problems).
+
+
 # Status
 
 Gathering prerequisites. MKCL 1.1.9 now includes bdwgc 7.4 as GC.
