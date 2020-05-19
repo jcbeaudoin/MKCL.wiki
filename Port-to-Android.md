@@ -45,6 +45,7 @@ worked on very soon.
 As of 2020/05/19, MKCL does a complete successful build on both ARM and AARCH64 versions of Android, along with i686 and x86_64, when done under termux.
 
 From a fresh termux, all that needs to be done is:
+<pre><code>
   pkg update
   pkg install build-essential
   pkg install git
@@ -53,6 +54,9 @@ From a fresh termux, all that needs to be done is:
   ./configure
   cd src
   make all
+</code></pre>
 
 You could also install emacs if you like to eventually try it with slime.
+
+BTW, termux features clang as the C compiler it provides and clang is good enough a GCC substitute for MKCL.
 
