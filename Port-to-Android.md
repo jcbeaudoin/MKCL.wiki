@@ -36,14 +36,14 @@ As a mean of getting native compilation without a full GCC port we could conside
 # Status
 
 
-The Android app "termux" came up to save the day!
+The Android app "Termux" came up to save the day!
 
 Thanks to its good services the Port to Android of MKCL could finally go the native and most natural way,
 and is now nearly complete! On ARM and AARCH64, the only part missing is the "FFI support of bytecode interpreter" already mentioned here above as an optional nice-to-have. It is currently stubbed out but will be
 worked on very soon.
-As of 2020/05/19, MKCL (fetched from its gihub.com master head) does a complete successful build on both ARM and AARCH64 versions of Android, along with i686 and x86_64, when done under termux.
+As of 2020/05/19, MKCL (fetched from its github.com master head) does a complete successful build on both ARM and AARCH64 versions of Android, along with i686 and x86_64, when done under Termux.
 
-From a fresh termux, all that needs to be done is:
+From a fresh Termux, all that needs to be done is:
 <pre><code>
   pkg update
   pkg install build-essential
@@ -57,5 +57,5 @@ From a fresh termux, all that needs to be done is:
 
 You could also install emacs if you like to eventually try it with slime.
 
-BTW, termux features clang as the C compiler it provides and clang is good enough a GCC substitute for MKCL.
+BTW, Termux features clang as the C compiler it provides and clang is good enough a GCC substitute for MKCL.
 
