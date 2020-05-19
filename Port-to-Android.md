@@ -35,14 +35,13 @@ As a mean of getting native compilation without a full GCC port we could conside
 
 # Status
 
-Gathering prerequisites. MKCL 1.1.9 now includes bdwgc 7.4 as GC.
 
 The Android app "termux" came up to save the day!
 
 Thanks to its good services the Port to Android of MKCL could finally go the native and most natural way,
 and is now nearly complete! On ARM and AARCH64, the only part missing is the "FFI support of bytecode interpreter" already mentioned here above as an optional nice-to-have. It is currently stubbed out but will be
 worked on very soon.
-As of 2020/05/19, MKCL does a complete successful build on both ARM and AARCH64 versions of Android, along with i686 and x86_64, when done under termux.
+As of 2020/05/19, MKCL (fetched from its gihub.com master head) does a complete successful build on both ARM and AARCH64 versions of Android, along with i686 and x86_64, when done under termux.
 
 From a fresh termux, all that needs to be done is:
 <pre><code>
