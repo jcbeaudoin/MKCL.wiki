@@ -32,7 +32,27 @@ Of course it does not mean that this will be required of every program produced 
 As a mean of getting native compilation without a full GCC port we could consider [tcc](http://bellard.org/tcc/) but then we would most probably face an issue with C library header files (maybe we could hack a set from public documentation and thus avoid license/copyright problems).
 
 
+
 # Status
 
 Gathering prerequisites. MKCL 1.1.9 now includes bdwgc 7.4 as GC.
+
+The Android app "termux" came up to save the day!
+
+Thanks to its good services the Port to Android of MKCL could finally go the native and most natural way,
+and is now nearly complete! On ARM and AARCH64, the only part missing is the "FFI support of bytecode interpreter" already mentioned here above as an optional nice-to-have. It is currently stubbed out but will be
+worked on very soon.
+As of 2020/05/19, MKCL does a complete successful build on both ARM and AARCH64 versions of Android, along with i686 and x86_64, when done under termux.
+
+From a fresh termux, all that needs to be done is:
+  pkg update
+  pkg install build-essential
+  pkg install git
+  git clone https://github.com/jcbeaudoin/MKCL.git
+  cd MKCL
+  ./configure
+  cd src
+  make all
+
+You could also install emacs if you like to eventually try it with slime.
 
