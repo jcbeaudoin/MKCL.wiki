@@ -41,7 +41,7 @@ The Android app "Termux" came up to save the day!
 Thanks to its good services the Port to Android of MKCL could finally go the native and most natural way,
 and is now nearly complete! On ARM and AARCH64, the only part missing is the "FFI support of bytecode interpreter" already mentioned here above as an optional nice-to-have. It is currently stubbed out but will be
 worked on very soon.
-As of 2020/05/19, MKCL (fetched from its github.com master head) does a complete successful build on both ARM and AARCH64 versions of Android, along with i686 and x86_64, when done under Termux.
+As of 2020/05/19, MKCL (fetched from its github.com master head) does a complete successful build on both i686 and x86_64 versions of Android (ARM and AARCH64 coming soon as both work under debian) when done under Termux.
 
 From a fresh Termux, all that needs to be done is:
 <pre><code>
